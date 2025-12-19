@@ -1,0 +1,23 @@
+/////////////////////// 3 задание /////////////////////
+
+// fetch("https://fakestoreapi.com/products")
+//   .then(response => response.json())
+//   .then(products => {
+//     const result = [];
+
+//     for (let i = 0; i < products.length; i++) {
+//       if (products[i].price > 100) {
+//         result.push({
+//           title: products[i].title,
+//           price: products[i].price
+//         });
+//       }
+//     }
+
+//     console.log(result);
+//   })
+//   .catch(error => {
+//     console.error("Ошибка:", error);
+//   });
+
+//   Во время выполнения экзамена у меня не работал нормально терминал, вообщем извините я не знаю правильно или нет я написала
